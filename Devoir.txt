@@ -1,0 +1,6 @@
+Projet Git MATOND_B1
+Nom: MATOND EMMANUELLE
+Classe: B1 INFORMATIQUE
+Cours: Mise en Oeuvre de reseau informatiques
+Professeur: M.MOMO KENFAC ROCK WELL
+Objectif: Créer un depot Git ajouter un fichier et inviter le professeur au projet.
